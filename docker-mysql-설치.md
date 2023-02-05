@@ -12,3 +12,4 @@
 
 ### 참고사항 :
 - docker status : exit - Exited는 중지된 상태, Up은 실행중인 상태
+- exit 중인 상태 일괄 삭제 : docker rm -v $(docker ps -a -q -f status=exited)
