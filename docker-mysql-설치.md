@@ -9,3 +9,6 @@
 - start mysql docker container : docker start mysql-container
 - restart mysql docker container : docker restart mysql-container
 - MySQL Docker Cotainer 접속 : docker exec -it mysql-container bash
+
+### 참고사항 :
+- docker status : exit - Exited는 중지된 상태, Up은 실행중인 상태
