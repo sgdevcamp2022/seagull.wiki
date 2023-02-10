@@ -8,6 +8,10 @@
 1. docker run --name redis-server -p 6379:6379 --network redis-net -d redis redis-server --appendonly yes
 2. docker run -it --network redis-net --rm redis redis-cli -h redis-server
 
+[ replica error ]
+- config set slave-read-only no
+- config set slave-read-only yes
+- 임시방편으로 no를 사용하나 yes에서 변경하면 안됨
 
 
 
